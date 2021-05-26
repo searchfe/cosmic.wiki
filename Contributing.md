@@ -1,5 +1,3 @@
-# Contributing
-
 First and foremost, thank you! We appreciate that you want to contribute to Cosmic Design, your time is valuable, and your contributions mean a lot to us.
 
 ## Issues
