@@ -1,7 +1,7 @@
 ## 对象
 
 * **[Color](https://www.npmjs.com/package/color)** 颜色基础对象
-* **ColorRef** 带模式的颜色基础对象，默认的模式包含 any/light/dark
+* **[ColorRef](https://github.com/design-to-release/cosmic/blob/main/src/base/common/color-ref.ts)** 带模式的颜色基础对象，默认的模式包含 any/light/dark
 * **[UIColor](https://github.com/design-to-release/cosmic/blob/main/src/base/browser/style/ui-color.ts)** 颜色模式库，在此添加全局基础配色
 
 ## 使用
@@ -18,4 +18,4 @@
 
 渲染时，通过ColorRef和模式变量获得当前环境对应的Color并使用。
 
-但目前开发框架没有提供App切换时自动触发所有组件的渲染操作，所以组件内需要注册外观服务（AppearanceService）的模式变化（onModeChanged）并完成响应。
+但目前开发框架没有提供App切换时自动触发所有组件的渲染操作，所以组件内需要注册[AppearanceService](https://github.com/design-to-release/cosmic/blob/main/src/workbench/services/appearance-service.ts)::onModeChanged并完成响应。
