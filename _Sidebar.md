@@ -2,7 +2,7 @@
 * [Roadmap](https://github.com/design-to-release/cosmic/wiki/Roadmap)
 
 
-**Contributing**
+**[Contributing](https://github.com/design-to-release/cosmic/wiki/Contributing)**
 
 * [Source Code Organization](https://github.com/design-to-release/cosmic/wiki/Source-Code-Organization)
 * User Interface
