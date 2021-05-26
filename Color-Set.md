@@ -1,1 +1,1 @@
-to be comleted..
+to be completed..
